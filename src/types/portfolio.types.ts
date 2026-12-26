@@ -28,6 +28,7 @@ export interface HeroContent {
   ctaSecondary: Cta;
   ctaTertiary: Cta;
   scrollCueLabel: string;
+  hireLine: string;
 }
 
 export interface AboutStat {
