@@ -36,7 +36,8 @@ export const portfolioData: PortfolioData = {
     { id: "rag", title: "RAG Knowledge Bots", tagline: "Answers grounded in your documents.", description: "Document ingestion, embeddings and retrieval, with escalation when the documents do not contain the answer.", icon: "📚" },
     { id: "automation", title: "Workflow Automation", tagline: "n8n automations connecting existing tools.", description: "Repeatable automations for operational workflows, with logging and failure handling instead of silent breakage.", icon: "⚙️" }
   ],
-  projects: [
+  projects: [     { id: "citeguard-ai", title: "CiteGuard AI",       summary: "Problem: vendor security questionnaires and RFPs stall deals while senior engineers rewrite the same answers, and a guessed compliance answer is worse than none.",       role: "Architecture: AI drafts each answer only from approved policies and past proposals, with the source cited on every answer, and exports the completed questionnaire in the client format.",       outcome: "Failure mode handled: certification, liability, data-residency and AI-training questions are never guessed — they pause for human review. In the sample run, 8 of 12 answers were auto-answered with citations and 4 went to a human.",       stack: ["AI Agents", "RAG", "Citations", "HITL", "Excel/CSV"],       githubUrl: "",       demoUrl: "https://rfp-agent-smoky.vercel.app", featured: true },
+    
     { id: "it-operations-assistant", title: "IT Operations Assistant",
       summary: "Problem: repetitive L1 IT questions need fast, grounded answers, but a wrong confident answer is worse than no answer.",
       role: "Architecture: LangGraph agent with hybrid RAG over IT knowledge, MCP tools, multi-tenant isolation per customer configuration, and human-in-the-loop review for escalations.",
