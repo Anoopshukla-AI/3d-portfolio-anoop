@@ -7,12 +7,12 @@ import "./styles/Navbar.css";
 gsap.registerPlugin(ScrollTrigger);
 
 const navLinks = [
-  { href: "#about", label: "ABOUT" },
+  { href: "#contact", label: "CONTACT" },
   { href: "#services", label: "SERVICES" },
   { href: "#timeline", label: "JOURNEY" },
   { href: "#projects", label: "WORK" },
   { href: "#stack", label: "STACK" },
-  { href: "#contact", label: "CONTACT" },
+  { href: "#about", label: "ABOUT" },
 ];
 
 const Navbar = () => {
