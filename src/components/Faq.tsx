@@ -7,17 +7,17 @@ const faqs = [
   {
     question: "What results has Anoop Shukla delivered?",
     answer:
-      "His AI agents cut manual work by 35% across 5 client deployments, including a support agent suite that reduced manual ticket handling and a RAG knowledge assistant used by 100+ employees.",
+      "His IT Operations Assistant passed 25/25 eval cases, defined as 15/15 for customer A plus 10/10 for customer B in the repo eval harness. No other metric is claimed.",
   },
   {
     question: "Is Anoop Shukla available to hire?",
     answer:
-      "Yes. Anoop Shukla is open to hire for AI Automation Engineer roles and contracts. Contact him at an.oops@hotmail.com or through the contact section of this portfolio.",
+      "Yes. He is available immediately for AI Automation Engineer roles in Delhi NCR or remote. Contact an.oops@hotmail.com.",
   },
   {
     question: "What technologies does Anoop Shukla use?",
     answer:
-      "LangChain, LangGraph, n8n, RAG pipelines, MCP tool integrations, Python, TypeScript, React and Three.js for interactive 3D web experiences.",
+      "Daily: Python, LangChain, LangGraph, n8n, FastAPI, Docker, PostgreSQL. Worked with: MCP, ChromaDB, AWS, OpenAI APIs, Git/GitHub.",
   },
   {
     question: "How can I contact Anoop Shukla?",
