@@ -52,10 +52,10 @@ export function Projects() {
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center mb-16">
           <span className="inline-block text-xs font-mono uppercase tracking-widest text-accent mb-4 px-4 py-2 rounded-full border border-accent/20 bg-accent/5">
-            Production Deployments
+            Case Studies
           </span>
           <h2 className="text-3xl md:text-5xl font-display font-bold">
-            Featured Work
+            Top 3 Case Studies + Eval
           </h2>
         </div>
         <div ref={cardsRef} className="flex flex-col gap-10">
@@ -92,7 +92,7 @@ export function Projects() {
                       </span>
                     )}
                     <span className="text-xs text-text-muted font-mono uppercase tracking-wider">
-                      {project.role}
+                      Case study
                     </span>
                   </div>
 
@@ -100,7 +100,7 @@ export function Projects() {
                     {project.title}
                   </h3>
                   <p className="text-text-secondary mb-6 leading-relaxed text-lg">
-                    {project.summary}
+                    {project.summary}</p><p className="text-text-secondary mb-6 leading-relaxed">{project.role}
                   </p>
 
                   {/* Tech stack pills */}
@@ -119,8 +119,8 @@ export function Projects() {
                   {/* Outcome callout */}
                   <div className="p-4 rounded-lg border-l-2 border-accent" style={{ background: 'rgba(13, 15, 18, 0.4)' }}>
                     <p className="text-sm text-text-primary">
-                      <span className="text-accent font-bold mr-2">↗ Outcome:</span>
-                      {project.outcome}
+                      <span className="text-accent font-bold mr-2">↗ Failure & Result:</span>
+                      {project.outcome}</p><div className="mt-4 flex gap-4">{project.githubUrl && <a href={project.githubUrl} target="_blank" rel="noreferrer" className="text-accent underline">Repo</a>}{project.demoUrl && <a href={project.demoUrl} target="_blank" rel="noreferrer" className="text-accent underline">Live demo</a>}</div><p className="hidden">
                     </p>
                   </div>
                 </div>
