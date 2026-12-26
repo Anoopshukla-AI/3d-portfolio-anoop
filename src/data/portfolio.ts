@@ -2,321 +2,91 @@ import { PortfolioData } from '../types/portfolio.types';
 
 export const portfolioData: PortfolioData = {
   personalInfo: {
-    name: "Anoop Shukla",
-    title: "AI Automation Engineer",
-    tagline: "LangChain · LangGraph · n8n · RAG · MCP Protocol",
-    location: "Gurugram, Haryana, India",
-    locationShort: "Gurugram · Delhi NCR",
-    email: "an.oops@hotmail.com",
-    github: "https://github.com/Anoopshukla-AI",
+    name: "Anoop Shukla", title: "AI Automation Engineer",
+    tagline: "Python · LangChain · LangGraph · n8n · RAG",
+    location: "Gurugram, Haryana, India", locationShort: "Gurugram · Delhi NCR · Remote",
+    email: "an.oops@hotmail.com", github: "https://github.com/Anoopshukla-AI",
     linkedin: "https://www.linkedin.com/in/an-oops",
-    podcast: "ClawOperator — Hindi AI Automation Podcast on Spotify",
-    availability: "Open to on-roll roles · Immediate availability",
-    yearsAI: "2",
-    yearsTotal: "9+"
+    podcast: "https://open.spotify.com/show/4IuI2l3d2k9mS8VJ2aE9K7",
+    availability: "Immediate availability · Delhi NCR / Remote", yearsAI: "2", yearsTotal: "9+"
   },
   heroContent: {
-    headline: "I build AI automation systems that replace manual work.",
-    subheadline: "Agentic workflows. RAG pipelines. Multi-agent orchestration. MCP Protocol. Production-ready AI across finance, operations, support, and HR — with monitoring, resilience, and governance built in.",
-    badgeLeft: "2 yrs Production AI",
-    badgeRight: "9+ yrs Enterprise IT",
-    ctaPrimary: {
-      label: "Contact Me",
-      href: "#contact"
-    },
-    ctaSecondary: {
-      label: "View Projects",
-      href: "#projects"
-    },
-    ctaTertiary: {
-      label: "GitHub",
-      href: "https://github.com/Anoopshukla-AI",
-      external: true
-    },
+    headline: "AI Automation Engineer for hiring teams: agents, RAG and workflow automation.",
+    subheadline: "9+ years in IT, 2 years building AI automation. Based in Gurugram, open to Delhi NCR and remote roles, available immediately.",
+    badgeLeft: "2 yrs AI automation", badgeRight: "9+ yrs IT",
+    ctaPrimary: { label: "Contact Me", href: "#contact" },
+    ctaSecondary: { label: "View Case Studies", href: "#projects" },
+    ctaTertiary: { label: "GitHub", href: "https://github.com/Anoopshukla-AI", external: true },
     scrollCueLabel: "scroll to explore",
-    hireLine: "Open to hire for AI Automation Engineer roles and contracts. My agents cut manual work by 35% across 5 client deployments."
+    hireLine: "For hiring managers: start with the three case studies below — problem, architecture, failure mode and result — then open the repo and live demo on each card. Only defined metric: 25/25 eval cases (15 + 10 across two customer configurations)."
   },
   about: {
     paragraphs: [
-      "I've been the first dedicated AI engineer at two organizations. No existing infrastructure, no playbook, no team. Just a mandate to build AI automation capability from scratch — and ship systems that actually run in production.",
-      "Before AI, 7 years in enterprise IT across Yum! Brands, Devyani International, and Feedback Infra. That background is not incidental. It's why every system I build has monitoring, circuit-breaker patterns, Docker deployment, and Responsible AI governance from day one — not bolted on after the fact.",
-      "Current focus: agentic systems, multi-agent orchestration with MCP and A2A Protocol, RAG pipelines, and n8n workflow automation that delivers 30–50% reductions in manual effort across real business functions."
+      "I am an AI Automation Engineer at Team Computers (Sep 2017–present), based in Gurugram. Before that I worked at TeamLease (May 2016–Sep 2017).",
+      "My background is 9+ years in IT with the last 2 years focused on AI automation: LangGraph agents, RAG pipelines and n8n workflows, with evaluation and human-in-the-loop review where an agent should escalate instead of answer."
     ],
     stats: [
-      { value: "2+", label: "Years Production AI" },
-      { value: "9+", label: "Years Enterprise IT" },
-      { value: "5", label: "Client Deployments" },
-      { value: "35%", label: "Manual Work Reduced" }
+      { value: "9+", label: "Years in IT" }, { value: "2", label: "Years in AI automation" },
+      { value: "25/25", label: "Eval cases passed (15 + 10, two customer configurations)" }
     ],
-    certifications: [
-      "AWS Certified Cloud Practitioner",
-      "MLOps with Vertex AI: Model Evaluation",
-      "AI Skills Fest 2026"
-    ]
+    certifications: []
   },
   services: [
-    {
-      id: "agent-workflows",
-      title: "AI Agent Workflows",
-      tagline: "Autonomous systems that handle multi-step operations without human-in-the-loop.",
-      description: "Multi-agent architectures built with LangChain, LangGraph, and CrewAI. Researcher, Analyst, and Writer agents coordinated via MCP server and A2A Protocol. Datadog observability and circuit-breaker resilience included as standard.",
-      icon: "workflow"
-    },
-    {
-      id: "rag-pipelines",
-      title: "RAG Pipelines",
-      tagline: "Give your AI access to the right knowledge at query time.",
-      description: "Document ingestion, chunking strategy, vector storage, and retrieval tuning across ChromaDB, Qdrant, FAISS, and pgvector. GuardRails AI and Responsible AI principles applied throughout. Built for accuracy under real query load.",
-      icon: "database"
-    },
-    {
-      id: "n8n-automation",
-      title: "n8n Automation Systems",
-      tagline: "End-to-end process automation, self-hosted and production-hardened.",
-      description: "From CRM sync to intelligent incident management. Self-hosted, version-controlled, and documented. Proven at reducing recurring manual operational tasks by 40–50% across infrastructure and business ops environments.",
-      icon: "nodes"
-    },
-    {
-      id: "llm-integrations",
-      title: "LLM Integration and Routing",
-      tagline: "Connect GPT-4o, Claude, or Gemini to workflows that actually do something.",
-      description: "Intent classification, auto-routing, NLP-based triage, and LLM-powered decision chains integrated into your existing support, finance, or operations stack. Works across Power Automate, n8n, Make.com, and FastAPI backends.",
-      icon: "plug"
-    },
-    {
-      id: "finance-ops-automation",
-      title: "Finance and Ops Automation",
-      tagline: "AI pipelines that turn raw data into decisions and reports — automatically.",
-      description: "GPT-4 data extraction pipelines feeding Power BI dashboards, automated reporting workflows, and ML classification systems for structured business data. Proven 5+ hours/week saved per pipeline in production.",
-      icon: "chart"
-    },
-    {
-      id: "content-automation",
-      title: "Content Automation Pipelines",
-      tagline: "Scalable content production without scaling headcount.",
-      description: "GPT-4 + Stable Diffusion creative pipelines in Make.com eliminating manual design and copy work. Research-to-publish automation connected to Notion, WordPress, and LinkedIn APIs.",
-      icon: "layers"
-    }
+    { id: "agents", title: "AI Agent Workflows", tagline: "LangGraph agents with tools, guardrails and human review.", description: "Agent workflows for IT and operations tasks, designed to escalate low-confidence or sensitive cases instead of guessing.", icon: "🤖" },
+    { id: "rag", title: "RAG Knowledge Bots", tagline: "Answers grounded in your documents.", description: "Document ingestion, embeddings and retrieval, with escalation when the documents do not contain the answer.", icon: "📚" },
+    { id: "automation", title: "Workflow Automation", tagline: "n8n automations connecting existing tools.", description: "Repeatable automations for operational workflows, with logging and failure handling instead of silent breakage.", icon: "⚙️" }
   ],
   projects: [
-    {
-      id: "mcp-copilot",
-      title: "Multi-Agent MCP Copilot",
-      summary: "Production multi-agent system with Researcher, Analyst, and Writer agents coordinated via MCP server and A2A Protocol. Built at Ummeed Housing Finance as the organization's most advanced AI deployment.",
-      role: "Sole AI Engineer",
-      outcome: "Replaced manual research-to-report workflow. Datadog observability and circuit-breaker resilience in production from day one.",
-      stack: [
-        "LangChain", "LangGraph", "MCP Protocol", "A2A Protocol",
-        "Python", "FastAPI", "Docker", "Datadog"
-      ],
-      githubUrl: "#",
-      demoUrl: null,
-      featured: true
-    },
-    {
-      id: "rag-knowledge-bot",
-      title: "RAG Knowledge Bot — 100+ Employee Deployment",
-      summary: "Production Retrieval-Augmented Generation system serving the entire employee base at Ummeed Housing Finance. Handles IT self-service queries with Responsible AI and GuardRails AI principles applied.",
-      role: "Sole AI Engineer",
-      outcome: "Cut repetitive IT support queries by 30–40%. First AI self-service system at the organization.",
-      stack: [
-        "LangChain", "ChromaDB", "GPT-4o", "FastAPI",
-        "Python", "GuardRails AI", "Docker"
-      ],
-      githubUrl: "#",
-      demoUrl: null,
-      featured: true
-    },
-    {
-      id: "agent-workflow-suite",
-      title: "Autonomous Agent Workflow Suite",
-      summary: "n8n + LangChain + GPT-4o/Gemini agent workflows deployed across Customer Support, Finance, and Operations at Ummeed Housing Finance. Handles ticket classification, routing, and resolution without human intervention on qualifying cases.",
-      role: "Sole AI Engineer",
-      outcome: "Reduced manual ticket handling by ~35%. Measurably improved SLA compliance.",
-      stack: [
-        "n8n", "LangChain", "GPT-4o", "Gemini",
-        "Python", "FastAPI", "PostgreSQL"
-      ],
-      githubUrl: "#",
-      demoUrl: null,
-      featured: true
-    },
-    {
-      id: "finance-reporting-pipeline",
-      title: "GPT-4 Finance Reporting Pipeline",
-      summary: "Automated finance data extraction using GPT-4 feeding structured outputs directly into Power BI dashboards. Eliminated manual data preparation and report compilation steps entirely.",
-      role: "AI Engineer",
-      outcome: "Saved ~5 hours/week per reporting cycle in production.",
-      stack: [
-        "GPT-4", "Python", "Power BI", "n8n", "PostgreSQL"
-      ],
-      githubUrl: "#",
-      demoUrl: null,
-      featured: false
-    },
-    {
-      id: "vendor-ml-classifier",
-      title: "Vendor Management ML Classifier",
-      summary: "First ML system deployed at Feedback Infra. Production classification model for vendor data management, replacing manual data sorting across the procurement function. Built and shipped as the client's first machine learning deployment.",
-      role: "Technical Lead + ML Engineer",
-      outcome: "Eliminated manual vendor data sorting at scale. First ML system in the organization's history.",
-      stack: [
-        "Python", "Scikit-learn", "PostgreSQL", "n8n"
-      ],
-      githubUrl: "#",
-      demoUrl: null,
-      featured: false
-    },
-    {
-      id: "it-chatbot-travel-house",
-      title: "First LLM Integration — International Travel House",
-      summary: "Deployed the client's first LLM integration: AI chatbots for FAQ handling and NLP-based intent classification with intelligent ticket auto-routing across customer support operations.",
-      role: "IT and AI Support Engineer",
-      outcome: "Reduced manual support triage by ~40% within the 4-month deployment.",
-      stack: [
-        "Power Automate", "NLP", "LLM Integration",
-        "Intent Classification", "Python"
-      ],
-      githubUrl: "#",
-      demoUrl: null,
-      featured: false
-    }
+    { id: "it-operations-assistant", title: "IT Operations Assistant",
+      summary: "Problem: repetitive L1 IT questions need fast, grounded answers, but a wrong confident answer is worse than no answer.",
+      role: "Architecture: LangGraph agent with hybrid RAG over IT knowledge, MCP tools, multi-tenant isolation per customer configuration, and human-in-the-loop review for escalations.",
+      outcome: "Failure mode handled: low-confidence, out-of-scope and sensitive requests are escalated to a human instead of answered. Result: 25/25 eval cases passed — defined as 15/15 for customer A plus 10/10 for customer B in the repo eval harness.",
+      stack: ["LangGraph", "Hybrid RAG", "MCP", "HITL", "Evals"],
+      githubUrl: "https://github.com/Anoopshukla-AI/it-operations-assistant",
+      demoUrl: "https://anoopshukla-ai.github.io/it-operations-assistant/", featured: true },
+    { id: "rag-knowledge-bot", title: "RAG Knowledge Bot",
+      summary: "Problem: knowledge sits in documents, so answers are slow and inconsistent when people search manually.",
+      role: "Architecture: document ingestion, chunking and embeddings into a vector store, retrieval of relevant passages, then a grounded answer with the retrieved context.",
+      outcome: "Failure mode handled: when retrieval finds no relevant passage, the bot should say it does not know rather than invent an answer. Result: a working custom RAG pipeline published as a public repo; no usage metric is claimed because none is verified.",
+      stack: ["Python", "RAG", "Embeddings", "ChromaDB"],
+      githubUrl: "https://github.com/Anoopshukla-AI/custom-rag-pipeline", featured: true },
+    { id: "build-automations", title: "Build Automations (n8n)",
+      summary: "Problem: operational work moves between tools by hand, so steps get missed and nobody can see where a workflow stopped.",
+      role: "Architecture: n8n workflows triggered by events or schedules, calling APIs and Python services, writing state to PostgreSQL so each run is traceable.",
+      outcome: "Failure mode handled: failed steps surface as errors to fix and re-run, instead of silently dropping work. Result: a public n8n automation portfolio; no time-saved metric is claimed because none is verified.",
+      stack: ["n8n", "Python", "FastAPI", "PostgreSQL"],
+      githubUrl: "https://github.com/Anoopshukla-AI/n8n-automation-portfolio", featured: true },
+    { id: "eval-harness", title: "Eval & Observability Harness",
+      summary: "Problem: an agent demo can look good while quietly failing on escalation, isolation or out-of-scope questions.",
+      role: "Architecture: a fixed eval case set run against two customer configurations, with traces and a dashboard in the IT Operations Assistant repo.",
+      outcome: "Failure mode handled: cases specifically test when the agent must escalate instead of answer. Result: 25/25 cases passed, defined as 15/15 (customer A) + 10/10 (customer B); this is an eval-set result, not a production accuracy claim.",
+      stack: ["Evals", "Observability", "LangGraph"],
+      githubUrl: "https://github.com/Anoopshukla-AI/it-operations-assistant",
+      demoUrl: "https://anoopshukla-ai.github.io/it-operations-assistant/", featured: true }
   ],
   stackItems: {
-    "LLMs": [
-      { name: "GPT-4o", icon: "openai" },
-      { name: "Claude", icon: "anthropic" },
-      { name: "Gemini", icon: "google" },
-      { name: "AWS Bedrock", icon: "aws" },
-      { name: "Azure OpenAI", icon: "azure" },
-      { name: "Groq", icon: "groq" }
+    "Daily use": [
+      { name: "Python", icon: "" }, { name: "LangChain", icon: "" }, { name: "LangGraph", icon: "" },
+      { name: "n8n", icon: "" }, { name: "FastAPI", icon: "" }, { name: "Docker", icon: "" }, { name: "PostgreSQL", icon: "" }
     ],
-    "Agents and Orchestration": [
-      { name: "LangChain", icon: "langchain" },
-      { name: "LangGraph", icon: "langgraph" },
-      { name: "CrewAI", icon: "crewai" },
-      { name: "AutoGen", icon: "autogen" },
-      { name: "MCP Protocol", icon: "mcp" },
-      { name: "A2A Protocol", icon: "a2a" }
-    ],
-    "RAG and Vector Search": [
-      { name: "ChromaDB", icon: "chroma" },
-      { name: "Qdrant", icon: "qdrant" },
-      { name: "FAISS", icon: "faiss" },
-      { name: "LlamaIndex", icon: "llama" },
-      { name: "pgvector", icon: "postgres" }
-    ],
-    "Workflow Automation": [
-      { name: "n8n", icon: "n8n" },
-      { name: "Make.com", icon: "make" },
-      { name: "Power Automate", icon: "microsoft" },
-      { name: "Zapier", icon: "zapier" }
-    ],
-    "Backend and MLOps": [
-      { name: "Python", icon: "python" },
-      { name: "FastAPI", icon: "fastapi" },
-      { name: "Docker", icon: "docker" },
-      { name: "GitHub Actions", icon: "github" },
-      { name: "Datadog", icon: "datadog" },
-      { name: "GuardRails AI", icon: "guardrails" },
-      { name: "Kubernetes", icon: "kubernetes" }
-    ],
-    "Cloud": [
-      { name: "AWS SageMaker", icon: "aws" },
-      { name: "Azure OpenAI", icon: "azure" },
-      { name: "GCP", icon: "gcp" },
-      { name: "Cloudflare", icon: "cloudflare" }
-    ],
-    "Data": [
-      { name: "PostgreSQL", icon: "postgres" },
-      { name: "Supabase", icon: "supabase" },
-      { name: "Redis", icon: "redis" },
-      { name: "Power BI", icon: "powerbi" }
+    "Worked with": [
+      { name: "MCP", icon: "" }, { name: "ChromaDB", icon: "" }, { name: "AWS", icon: "" },
+      { name: "OpenAI APIs", icon: "" }, { name: "Git / GitHub", icon: "" }
     ]
   },
   timelineItems: [
-    {
-      id: "noc-yum",
-      period: "May 2016 – Sep 2020",
-      title: "NOC Engineer → L2 Infrastructure Support",
-      company: "Yum! Brands",
-      companyNote: "via TeamLease Services (2016–17), then Team Computers (2017–20)",
-      location: "New Delhi, India",
-      type: "foundation",
-      highlights: [
-        "Enterprise infrastructure support across POS systems, networking, and server management.",
-        "Built automation scripts reducing manual incident resolution time.",
-        "Managed L2 tickets, escalations, and SLA compliance in high-volume environments."
-      ]
-    },
-    {
-      id: "devyani",
-      period: "Sep 2020 – Mar 2021",
-      title: "IT Project Manager",
-      company: "Devyani International Limited",
-      companyNote: "via Team Computers",
-      location: "Gurugram, India",
-      type: "progression",
-      highlights: [
-        "Designed AI-assisted performance dashboards for restaurant operations and supply chain.",
-        "Managed full IT project lifecycle — infrastructure rollouts, vendor coordination, stakeholder management."
-      ]
-    },
-    {
-      id: "feedback-infra",
-      period: "Mar 2021 – Jan 2024",
-      title: "Technical Lead — IT Infrastructure and AI Automation",
-      company: "Feedback Infra Pvt. Ltd.",
-      companyNote: "via Team Computers",
-      location: "Gurugram, India",
-      type: "milestone",
-      highlights: [
-        "Built the client's first ML system: production vendor classification model eliminating manual data sorting at scale.",
-        "Introduced n8n automation workflows reducing recurring manual tasks by 40–50%.",
-        "Led engineering team, established automation KPIs, mentored team on AI and automation tooling."
-      ]
-    },
-    {
-      id: "travel-house",
-      period: "Jan 2024 – Apr 2024",
-      title: "IT and AI Support Engineer",
-      company: "International Travel House Limited",
-      companyNote: "via Team Computers",
-      location: "New Delhi, India",
-      type: "milestone",
-      highlights: [
-        "Deployed client's first LLM integration — AI chatbots with NLP intent classification and auto-routing.",
-        "Reduced manual support triage by ~40% within 4-month deployment."
-      ]
-    },
-    {
-      id: "ummeed",
-      period: "Apr 2024 – Present",
-      title: "AI Automation Engineer",
-      company: "Ummeed Housing Finance Pvt. Ltd.",
-      companyNote: "via Team Computers · First dedicated AI engineer",
-      location: "Gurugram, India",
-      type: "current",
-      highlights: [
-        "Autonomous agent workflows (n8n + LangChain + GPT-4o/Gemini) across Support, Finance, and Operations — ~35% reduction in manual ticket handling.",
-        "Production RAG knowledge bot (LangChain + ChromaDB) serving 100+ employees — 30–40% reduction in repetitive IT queries.",
-        "Multi-agent MCP Copilot with Researcher, Analyst, and Writer agents — MCP server, A2A Protocol, Datadog, Docker.",
-        "Finance reporting pipeline (GPT-4 → Power BI) saving ~5 hours/week. Creative automation pipeline eliminating ~8 hours/week of manual design work."
-      ]
-    }
+    { id: "team-computers", period: "Sep 2017 – Present", title: "AI Automation Engineer", company: "Team Computers", location: "Gurugram", type: "Full-time",
+      highlights: ["9+ years in IT overall; last 2 years in AI automation", "LangGraph and LangChain agent workflows", "RAG knowledge bots with evals and n8n automation"] },
+    { id: "teamlease", period: "May 2016 – Sep 2017", title: "IT Support", company: "TeamLease", location: "India", type: "Full-time",
+      highlights: ["IT support and operations"] }
   ],
   contactLinks: {
-    headline: "Ready to automate something that matters?",
-    subtext: "Based in Gurugram. Open to on-roll AI Engineering roles across Delhi NCR — Gurugram, Noida, Delhi, Ghaziabad. Available for remote AI automation contracts. Immediate availability.",
-    availabilityBadge: "Available Now",
-    locationLine: "Gurugram, India · Delhi NCR · Remote",
-    email: "an.oops@hotmail.com",
-    linkedin: "https://www.linkedin.com/in/an-oops",
-    github: "https://github.com/Anoopshukla-AI",
-    resume: "/resume.pdf",
-    promptbase: "https://promptbase.com/profile/anoops",
-    gumroad: "https://anoops.gumroad.com/",
-    spotify: "https://open.spotify.com/show/36pgWMgonKdkgqRxFZXsX5?si=f69f972875ac496f",
-    closingLine: "No pitch decks. Just a conversation about what you need built."
+    headline: "Hiring for an AI Automation Engineer?",
+    subtext: "Based in Gurugram, open to Delhi NCR and remote roles, available immediately.",
+    availabilityBadge: "Immediate availability", locationLine: "Gurugram · Delhi NCR · Remote",
+    email: "an.oops@hotmail.com", linkedin: "https://www.linkedin.com/in/an-oops",
+    github: "https://github.com/Anoopshukla-AI", resume: "", promptbase: "", gumroad: "",
+    spotify: "https://open.spotify.com/show/4IuI2l3d2k9mS8VJ2aE9K7",
+    closingLine: "Open the case-study repos and demos above, or contact me directly."
   }
 };
