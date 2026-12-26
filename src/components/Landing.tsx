@@ -5,9 +5,9 @@ import { portfolioData } from "../data/portfolio";
 const { personalInfo, heroContent } = portfolioData;
 
 const proofPoints = [
-  { value: "35%", label: "less manual work" },
-  { value: "9+ years", label: "enterprise IT & AI" },
-  { value: "5", label: "client AI deployments" },
+  { value: "25/25", label: "eval cases (15+10, two customers)" },
+  { value: "9+ / 2 yrs", label: "IT / AI automation" },
+  { value: "Immediate", label: "Delhi NCR / Remote" },
 ];
 
 const Landing = ({ children }: PropsWithChildren) => {
@@ -24,7 +24,7 @@ const Landing = ({ children }: PropsWithChildren) => {
             </h1>
             <p style={{ maxWidth: "34rem", marginTop: "1rem", lineHeight: 1.6 }}>
               AI Automation Engineer building LangChain, LangGraph, n8n and RAG
-              agents that cut manual work by 35%.
+              agents for hiring teams in Delhi NCR and remote roles.
             </p>
             <p style={{ marginTop: "0.75rem", fontWeight: 600 }}>
               {heroContent.hireLine}
