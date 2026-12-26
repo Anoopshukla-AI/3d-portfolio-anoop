@@ -69,7 +69,7 @@ const AskAgent = () => {
   };
 
   return (
-    <div className="fixed bottom-5 right-5 z-[9999] flex flex-col items-end gap-3 font-sans">
+    <div className="fixed bottom-5 right-16 md:bottom-24 md:right-5 z-[9999] flex flex-col items-end gap-3 font-sans">
       {open && (
         <div role="dialog" aria-label="Ask Anoop's agent" className="flex h-[480px] max-h-[75vh] w-[360px] max-w-[calc(100vw-2.5rem)] flex-col overflow-hidden rounded-2xl border border-white/10 bg-slate-950/95 shadow-2xl backdrop-blur">
           <div className="flex items-center justify-between bg-gradient-to-r from-cyan-500/20 to-violet-500/20 px-4 py-3">

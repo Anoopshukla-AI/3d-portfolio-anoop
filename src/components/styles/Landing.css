@@ -396,3 +396,10 @@ h2.landing-info-h2 {
     font-size: 75px;
   }
 }
+
+/* Keep Contact Me clear of the fixed social-icon rail */
+@media screen and (min-width: 900px) {
+  .landing-contact {
+    margin-left: 56px;
+  }
+}

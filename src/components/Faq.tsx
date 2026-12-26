@@ -22,7 +22,7 @@ const faqs = [
   {
     question: "How can I contact Anoop Shukla?",
     answer:
-      "Email an.oops@hotmail.com, connect on LinkedIn at linkedin.com/in/anoop-shukla-895b88145, or see his code on GitHub at github.com/Anoopshukla-AI.",
+      "Email an.oops@hotmail.com, connect on LinkedIn at linkedin.com/in/an-oops, or see his code on GitHub at github.com/Anoopshukla-AI.",
   },
 ];
 

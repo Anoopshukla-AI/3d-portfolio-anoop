@@ -4,6 +4,7 @@ import Landing from "./Landing";
 import Navbar from "./Navbar";
 import SocialIcons from "./SocialIcons";
 import Footer from "./Footer";
+import Faq from "./Faq";
 import setSplitText from "./utils/splitText";
 
 // Sections — the premium layout system
@@ -47,6 +48,7 @@ const MainContainer = ({ children }: PropsWithChildren) => {
             <Projects />
             <Stack />
             <Contact />
+            <Faq />
             <Footer />
           </div>
         </div>
