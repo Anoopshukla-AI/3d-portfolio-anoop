@@ -13,27 +13,28 @@ export const portfolioData: PortfolioData = {
     podcast: "ClawOperator — Hindi AI Automation Podcast on Spotify",
     availability: "Open to on-roll roles · Immediate availability",
     yearsAI: "2",
-    yearsTotal: "10"
+    yearsTotal: "9+"
   },
   heroContent: {
     headline: "I build AI automation systems that replace manual work.",
     subheadline: "Agentic workflows. RAG pipelines. Multi-agent orchestration. MCP Protocol. Production-ready AI across finance, operations, support, and HR — with monitoring, resilience, and governance built in.",
     badgeLeft: "2 yrs Production AI",
-    badgeRight: "10 yrs Enterprise IT",
+    badgeRight: "9+ yrs Enterprise IT",
     ctaPrimary: {
-      label: "View Projects",
-      href: "#projects"
-    },
-    ctaSecondary: {
       label: "Contact Me",
       href: "#contact"
+    },
+    ctaSecondary: {
+      label: "View Projects",
+      href: "#projects"
     },
     ctaTertiary: {
       label: "GitHub",
       href: "https://github.com/Anoopshukla-AI",
       external: true
     },
-    scrollCueLabel: "scroll to explore"
+    scrollCueLabel: "scroll to explore",
+    hireLine: "Open to hire for AI Automation Engineer roles and contracts. My agents cut manual work by 35% across 5 client deployments."
   },
   about: {
     paragraphs: [
@@ -43,9 +44,9 @@ export const portfolioData: PortfolioData = {
     ],
     stats: [
       { value: "2+", label: "Years Production AI" },
-      { value: "10+", label: "Years Enterprise IT" },
+      { value: "9+", label: "Years Enterprise IT" },
       { value: "5", label: "Client Deployments" },
-      { value: "30–50%", label: "Manual Effort Reduced" }
+      { value: "35%", label: "Manual Work Reduced" }
     ],
     certifications: [
       "AWS Certified Cloud Practitioner",
