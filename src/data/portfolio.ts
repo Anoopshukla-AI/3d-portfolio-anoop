@@ -44,7 +44,7 @@ export const portfolioData: PortfolioData = {
       outcome: "Failure mode handled: low-confidence, out-of-scope and sensitive requests are escalated to a human instead of answered. Result: 25/25 eval cases passed — defined as 15/15 for customer A plus 10/10 for customer B in the repo eval harness.",
       stack: ["LangGraph", "Hybrid RAG", "MCP", "HITL", "Evals"],
       githubUrl: "https://github.com/Anoopshukla-AI/it-operations-assistant",
-      demoUrl: "https://anoopshukla-ai.github.io/it-operations-assistant/", featured: true },
+      demoUrl: "https://huggingface.co/spaces/Anoopvshukla/it-operations-assistant", featured: true },
     { id: "rag-knowledge-bot", title: "RAG Knowledge Bot",
       summary: "Problem: knowledge sits in documents, so answers are slow and inconsistent when people search manually.",
       role: "Architecture: document ingestion, chunking and embeddings into a vector store, retrieval of relevant passages, then a grounded answer with the retrieved context.",
