@@ -18,7 +18,7 @@ export const portfolioData: PortfolioData = {
     ctaSecondary: { label: "View Case Studies", href: "#projects" },
     ctaTertiary: { label: "GitHub", href: "https://github.com/Anoopshukla-AI", external: true },
     scrollCueLabel: "scroll to explore",
-    hireLine: "For hiring managers: start with the three case studies below — problem, architecture, failure mode and result — then open the repo and live demo on each card. Only defined metric: 25/25 eval cases (15 + 10 across two customer configurations)."
+    hireLine: "For hiring managers: start with the case studies below — problem, architecture, failure mode and result — then open the repo and live demo on each card. Only defined metric: 25/25 eval cases (15 + 10 across two customer configurations)."
   },
   about: {
     paragraphs: [
@@ -36,7 +36,7 @@ export const portfolioData: PortfolioData = {
     { id: "rag", title: "RAG Knowledge Bots", tagline: "Answers grounded in your documents.", description: "Document ingestion, embeddings and retrieval, with escalation when the documents do not contain the answer.", icon: "📚" },
     { id: "automation", title: "Workflow Automation", tagline: "n8n automations connecting existing tools.", description: "Repeatable automations for operational workflows, with logging and failure handling instead of silent breakage.", icon: "⚙️" }
   ],
-  projects: [     { id: "citeguard-ai", title: "CiteGuard AI",       summary: "Problem: vendor security questionnaires and RFPs stall deals while senior engineers rewrite the same answers, and a guessed compliance answer is worse than none.",       role: "Architecture: AI drafts each answer only from approved policies and past proposals, with the source cited on every answer, and exports the completed questionnaire in the client format.",       outcome: "Failure mode handled: certification, liability, data-residency and AI-training questions are never guessed — they pause for human review. In the sample run, 8 of 12 answers were auto-answered with citations and 4 went to a human.",       stack: ["AI Agents", "RAG", "Citations", "HITL", "Excel/CSV"],       githubUrl: "",       demoUrl: "https://rfp-agent-smoky.vercel.app", featured: true },
+  projects: [     { id: "lead-agent", title: "Lead Agent", summary: "Problem: coaches, agencies and consultants whose ads work lose leads when replies come six hours late.", role: "Architecture: inbound leads are captured by form webhook, written to a Google Sheet or CRM row before any reply, qualified with business-specific questions, weights and thresholds, then booked (Hot/Warm) or backed off, with a day-3 owner follow-up task.", outcome: "Failure mode handled: it never auto-messages the customer on its own, Cold leads get nurture instead of a call push, and the owner is alerted on failure. 49 tests cover dedupe, tenant isolation and pipeline transitions. The live demo is simulated; WhatsApp/Instagram capture is not live yet.", stack: ["n8n", "Python", "Google Sheets", "Webhooks", "Tests"], githubUrl: "https://github.com/Anoopshukla-AI/production-lead-support-agent", demoUrl: "https://lead-agent-seven-khaki.vercel.app/", featured: true }, { id: "citeguard-ai", title: "CiteGuard AI", summary: "Problem: vendor security questionnaires and RFPs stall deals while senior engineers rewrite the same answers, and a guessed compliance answer is worse than none.", role: "Architecture: AI drafts each answer only from approved policies and past proposals, with the source cited on every answer, and exports the completed questionnaire in the client format.", outcome: "Failure mode handled: certification, liability, data-residency and AI-training questions are never guessed — they pause for human review. In the sample run, 8 of 12 answers were auto-answered with citations and 4 went to a human.", stack: ["AI Agents", "RAG", "Citations", "HITL", "Excel/CSV"], githubUrl: "", demoUrl: "https://rfp-agent-smoky.vercel.app", featured: true }, title: "CiteGuard AI",       summary: "Problem: vendor security questionnaires and RFPs stall deals while senior engineers rewrite the same answers, and a guessed compliance answer is worse than none.",       role: "Architecture: AI drafts each answer only from approved policies and past proposals, with the source cited on every answer, and exports the completed questionnaire in the client format.",       outcome: "Failure mode handled: certification, liability, data-residency and AI-training questions are never guessed — they pause for human review. In the sample run, 8 of 12 answers were auto-answered with citations and 4 went to a human.",       stack: ["AI Agents", "RAG", "Citations", "HITL", "Excel/CSV"],       githubUrl: "",       demoUrl: "https://rfp-agent-smoky.vercel.app", featured: true },
     
     { id: "it-operations-assistant", title: "IT Operations Assistant",
       summary: "Problem: repetitive L1 IT questions need fast, grounded answers, but a wrong confident answer is worse than no answer.",
@@ -45,12 +45,7 @@ export const portfolioData: PortfolioData = {
       stack: ["LangGraph", "Hybrid RAG", "MCP", "HITL", "Evals", "Observability"],
       githubUrl: "https://github.com/Anoopshukla-AI/it-operations-assistant",
       demoUrl: "https://huggingface.co/spaces/Anoopvshukla/it-operations-assistant", featured: true },
-    { id: "rag-knowledge-bot", title: "RAG Knowledge Bot",
-      summary: "Problem: knowledge sits in documents, so answers are slow and inconsistent when people search manually.",
-      role: "Architecture: document ingestion, chunking and embeddings into a vector store, retrieval of relevant passages, then a grounded answer with the retrieved context.",
-      outcome: "Failure mode handled: when retrieval finds no relevant passage, the bot should say it does not know rather than invent an answer. Result: a working custom RAG pipeline published as a public repo; no usage metric is claimed because none is verified.",
-      stack: ["Python", "RAG", "Embeddings", "ChromaDB"],
-      githubUrl: "https://github.com/Anoopshukla-AI/custom-rag-pipeline", featured: true },
+    
     { id: "build-automations", title: "Build Automations (n8n)",
       summary: "Problem: operational work moves between tools by hand, so steps get missed and nobody can see where a workflow stopped.",
       role: "Architecture: n8n workflows triggered by events or schedules, calling APIs and Python services, writing state to PostgreSQL so each run is traceable.",
@@ -79,7 +74,7 @@ export const portfolioData: PortfolioData = {
     subtext: "Based in Gurugram, open to Delhi NCR and remote roles, available immediately.",
     availabilityBadge: "Immediate availability", locationLine: "Gurugram · Delhi NCR · Remote",
     email: "an.oops@hotmail.com", linkedin: "https://www.linkedin.com/in/an-oops",
-    github: "https://github.com/Anoopshukla-AI", resume: "", promptbase: "", gumroad: "",
+    github: "https://github.com/Anoopshukla-AI", resume: "/resume.pdf", promptbase: "", gumroad: "",
     spotify: "https://open.spotify.com/show/4IuI2l3d2k9mS8VJ2aE9K7",
     closingLine: "Open the case-study repos and demos above, or contact me directly."
   }
