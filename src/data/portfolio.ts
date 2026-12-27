@@ -40,9 +40,9 @@ export const portfolioData: PortfolioData = {
     
     { id: "it-operations-assistant", title: "IT Operations Assistant",
       summary: "Problem: repetitive L1 IT questions need fast, grounded answers, but a wrong confident answer is worse than no answer.",
-      role: "Architecture: LangGraph agent with hybrid RAG over IT knowledge, MCP tools, multi-tenant isolation per customer configuration, and human-in-the-loop review for escalations.",
+      role: "Architecture: LangGraph agent with hybrid RAG over IT knowledge, MCP tools, multi-tenant isolation per customer configuration, and human-in-the-loop review for escalations. Includes an eval and observability harness: a fixed eval case set run against two customer configurations, with traces and a dashboard, with 25/25 cases passed.",
       outcome: "Failure mode handled: low-confidence, out-of-scope and sensitive requests are escalated to a human instead of answered. Result: 25/25 eval cases passed — defined as 15/15 for customer A plus 10/10 for customer B in the repo eval harness.",
-      stack: ["LangGraph", "Hybrid RAG", "MCP", "HITL", "Evals"],
+      stack: ["LangGraph", "Hybrid RAG", "MCP", "HITL", "Evals", "Observability"],
       githubUrl: "https://github.com/Anoopshukla-AI/it-operations-assistant",
       demoUrl: "https://huggingface.co/spaces/Anoopvshukla/it-operations-assistant", featured: true },
     { id: "rag-knowledge-bot", title: "RAG Knowledge Bot",
@@ -57,13 +57,6 @@ export const portfolioData: PortfolioData = {
       outcome: "Failure mode handled: failed steps surface as errors to fix and re-run, instead of silently dropping work. Result: a public n8n automation portfolio; no time-saved metric is claimed because none is verified.",
       stack: ["n8n", "Python", "FastAPI", "PostgreSQL"],
       githubUrl: "https://github.com/Anoopshukla-AI/n8n-automation-portfolio", featured: true },
-    { id: "eval-harness", title: "Eval & Observability Harness",
-      summary: "Problem: an agent demo can look good while quietly failing on escalation, isolation or out-of-scope questions.",
-      role: "Architecture: a fixed eval case set run against two customer configurations, with traces and a dashboard in the IT Operations Assistant repo.",
-      outcome: "Failure mode handled: cases specifically test when the agent must escalate instead of answer. Result: 25/25 cases passed, defined as 15/15 (customer A) + 10/10 (customer B); this is an eval-set result, not a production accuracy claim.",
-      stack: ["Evals", "Observability", "LangGraph"],
-      githubUrl: "https://github.com/Anoopshukla-AI/it-operations-assistant",
-      demoUrl: "https://anoopshukla-ai.github.io/it-operations-assistant/", featured: true }
   ],
   stackItems: {
     "Daily use": [
