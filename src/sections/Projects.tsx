@@ -55,7 +55,7 @@ export function Projects() {
             Case Studies
           </span>
           <h2 className="text-3xl md:text-5xl font-display font-bold">
-            Top 3 Case Studies + Eval
+            Top 3 Case Studies
           </h2>
         </div>
         <div ref={cardsRef} className="flex flex-col gap-10">
