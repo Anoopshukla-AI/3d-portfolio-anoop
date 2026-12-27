@@ -1,1 +1,82 @@
-Please replace this file with your actual PDF resume.
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 4000 >>
+stream
+BT /F2 20 Tf 56 750 Td 15 TL
+(ANOOP SHUKLA) Tj T*
+/F1 11 Tf
+(AI Automation Engineer - Python, LangChain, LangGraph, n8n, RAG) Tj T*
+(Gurugram, Haryana, India - Delhi NCR / Remote - Immediate availability) Tj T*
+(an.oops@hotmail.com - github.com/Anoopshukla-AI - linkedin.com/in/an-oops) Tj T*
+(anoops.pages.dev) Tj T*
+() Tj T*
+/F2 12 Tf
+(SUMMARY) Tj T*
+/F1 10.5 Tf
+(9+ years in IT, with the last 2 years building AI automation: LangGraph) Tj T*
+(agents, RAG pipelines and n8n workflows, with evaluation and) Tj T*
+(human-in-the-loop review where an agent should escalate instead of answer.) Tj T*
+() Tj T*
+/F2 12 Tf
+(EXPERIENCE) Tj T*
+/F1 10.5 Tf
+(AI Automation Engineer - Team Computers, Gurugram - Sep 2017 to Present) Tj T*
+(- 9+ years in IT overall; last 2 years in AI automation.) Tj T*
+(- LangGraph and LangChain agent workflows.) Tj T*
+(- RAG knowledge bots with evals and n8n automation.) Tj T*
+(IT Support - TeamLease, India - May 2016 to Sep 2017) Tj T*
+(- IT support and operations.) Tj T*
+() Tj T*
+/F2 12 Tf
+(CASE STUDIES) Tj T*
+/F1 10.5 Tf
+(Lead Agent - lead qualification and support agent for coaches, agencies) Tj T*
+(and consultants. Captures inbound leads by form webhook, writes the) Tj T*
+(Google Sheet or CRM row before any reply, qualifies with business-) Tj T*
+(specific questions and thresholds, and never auto-messages the customer.) Tj T*
+(49 tests. Live demo: lead-agent-seven-khaki.vercel.app) Tj T*
+(CiteGuard AI - drafts vendor security questionnaire and RFP answers only) Tj T*
+(from approved policies and past proposals, with citations. Sensitive) Tj T*
+(questions pause for human review. Sample: 8 of 12 auto-answered, 4 human.) Tj T*
+(IT Operations Assistant - LangGraph agent with hybrid RAG, MCP tools,) Tj T*
+(multi-tenant isolation and human review. 25/25 eval cases passed.) Tj T*
+(Build Automations with n8n - event and schedule triggered workflows) Tj T*
+(calling APIs and Python services, with state in PostgreSQL.) Tj T*
+() Tj T*
+/F2 12 Tf
+(SKILLS) Tj T*
+/F1 10.5 Tf
+(Daily use: Python, LangChain, LangGraph, n8n, FastAPI, Docker, PostgreSQL) Tj T*
+(Worked with: MCP, ChromaDB, AWS, OpenAI APIs, Git / GitHub) Tj T*
+ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000260 00000 n 
+0000000330 00000 n 
+0000000405 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3400
+%%EOF
